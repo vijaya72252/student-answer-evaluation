@@ -1,3 +1,5 @@
+> Originally built by [Vijayendra Kumar Dasari](https://github.com/mikey3110). Copied here with the author's permission.
+
 # Answer Script App
 
 The app is built one phase at a time. Phases 1–27, 29–46 are implemented; Phase 28 is deferred until Phase 27 has been used on real scripts.
